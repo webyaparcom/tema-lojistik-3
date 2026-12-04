@@ -381,8 +381,8 @@
       "name": "Değer Gradyan Sınır — dönen ışıklı kenarlı koyu kartlar",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-text, #111318)",
-        "accent": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
         "cardbg": "var(--mx-site-surface, #ffffff)",
@@ -564,7 +564,7 @@
       "local": "body",
       "desing": {
         "img": "lojistik-3-kamyonet.webp",
-        "bgcolor": "var(--mx-site-text, #111318)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "yuzen-gorsel",
         "name": {
           "tr": "Kervan Ekspres",
@@ -1642,8 +1642,8 @@
     {
       "name": "Sayfa Çerçeve — kenarlı çerçeve, altta numaralı sayfa şeridi",
       "desing": {
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
-        "color": "var(--mx-site-text, #111318)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "stil": "yatay-kart",
         "height": "200",
         "opacity": "0.5",
@@ -2205,7 +2205,7 @@
         "ar"
       ],
       "desing": {
-        "stil": "koyu",
+        "stil": "kartli",
         "max": "1200px",
         "bgcolor": "var(--mx-site-primary, #2563eb)",
         "baslik": {
@@ -2227,11 +2227,24 @@
         "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 16%, transparent)",
         "accent": "var(--mx-site-primary-contrast, #ffffff)",
         "accentInk": "var(--mx-site-primary-contrast, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "desen": "noktalar",
+        "title": {
+          "tr": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "tr": "",
+          "en": "",
+          "ar": ""
+        }
       },
       "data": [
         {
-          "sayi": 3,
+          "deger": 3,
+          "onek": "",
+          "sonek": "",
           "etiket": {
             "tr": "Yetki belgesi türü",
             "en": "Licence types",
@@ -2241,10 +2254,13 @@
             "tr": "",
             "en": "",
             "ar": ""
-          }
+          },
+          "ikon": "verified"
         },
         {
-          "sayi": 6,
+          "deger": 6,
+          "onek": "",
+          "sonek": "",
           "etiket": {
             "tr": "Hizmet alanı",
             "en": "Service areas",
@@ -2254,10 +2270,13 @@
             "tr": "",
             "en": "",
             "ar": ""
-          }
+          },
+          "ikon": "category"
         },
         {
-          "sayi": 4,
+          "deger": 4,
+          "onek": "",
+          "sonek": "",
           "etiket": {
             "tr": "Süreç adımı",
             "en": "Process steps",
@@ -2267,10 +2286,13 @@
             "tr": "",
             "en": "",
             "ar": ""
-          }
+          },
+          "ikon": "timeline"
         },
         {
-          "sayi": 6,
+          "deger": 6,
+          "onek": "",
+          "sonek": "",
           "etiket": {
             "tr": "Gün hizmet (haftalık)",
             "en": "Days a week",
@@ -2280,7 +2302,8 @@
             "tr": "",
             "en": "",
             "ar": ""
-          }
+          },
+          "ikon": "calendar_month"
         }
       ],
       "id": "bc4sz4",
@@ -2746,7 +2769,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-surface, #f6f7f9)",
-        "text": "var(--mx-site-text, #111318)",
+        "text": {
+          "tr": "Belirli bir tarihte yapılacak evden eve taşıma ve eşya taşıma hizmetlerinde cayma hakkı bulunmaz (6502 sayılı Kanun md. 15/g); iptal ve değişiklik koşulları sözleşmede yazılıdır.",
+          "en": "There is no right of withdrawal for home-moving and goods-transport services to be performed on a specific date (Law No. 6502 art. 15/g); cancellation and change terms are in the contract.",
+          "ar": "لا يوجد حق عدول في خدمات نقل الأثاث والبضائع المحددة بتاريخ معيّن (المادة 15/ز من القانون التركي رقم 6502)؛ وشروط الإلغاء والتعديل مذكورة في العقد."
+        },
         "btn1Url": "teklif-al",
         "btn2Url": "belgelerimiz",
         "number": "903420000000",
