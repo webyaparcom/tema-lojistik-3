@@ -38,21 +38,20 @@
   <link rel="preload" href="/src/fonts/nunito-sans/nunito-sans-latin-ext-400-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/src/fonts/nunito-sans/nunito-sans-latin-ext-500-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/src/fonts/nunito-sans/nunito-sans-latin-ext-700-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/src/fonts/nunito-sans.css?v=i12yg" />
-  <link rel="stylesheet" href="/src/fonts/poppins.css?v=i12yg" />
-  <link rel="stylesheet" href="/src/fonts/ibm-plex-sans-arabic.css?v=i12yg" />
-  <link rel="stylesheet" href="/src/fonts/noto-kufi-arabic.css?v=i12yg" />
-  <link rel="stylesheet" href="/src/rubik.css?v=i12yg" />
-  <link rel="stylesheet" href="/src/css.css?v=i12yg" />
-  <link rel="stylesheet" href="/src/mx-ds.css?v=i12yg" />
+  <link rel="stylesheet" href="/src/fonts/nunito-sans.css?v=8dd2854e" />
+  <link rel="stylesheet" href="/src/fonts/poppins.css?v=405b611a" />
+  <link rel="stylesheet" href="/src/fonts/ibm-plex-sans-arabic.css?v=f0305d2e" />
+  <link rel="stylesheet" href="/src/fonts/noto-kufi-arabic.css?v=af58488b" />
+  <link rel="stylesheet" href="/src/rubik.css?v=d8bf8876" />
+  <link rel="stylesheet" href="/src/css.css?v=01bc1344" />
+  <link rel="stylesheet" href="/src/mx-ds.css?v=33d83fcb" />
   
-  <link rel="stylesheet" href="/src/mx-ui.css?v=i12yg" />
-  <link rel="preload" href="/src/material-symbols-outlined.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/src/material-symbols-outlined.css?v=i12yg" />
+  <link rel="stylesheet" href="/src/mx-ui.css?v=1e0459e3" />
+  <link rel="stylesheet" href="/src/material-symbols-outlined.css?v=627a4927" />
   
-  <link rel="stylesheet" href="/src/cookie.css?v=i12yg" />
-  <link rel="stylesheet" href="/src/swiper-bundle.min.css?v=i12yg" />
-  <link rel="shortcut icon" href="/img/icon.png?v=i12yg" type="image/png" />
+  <link rel="stylesheet" href="/src/cookie.css?v=6c3fbe06" />
+  <link rel="stylesheet" href="/src/swiper-bundle.min.css?v=ca16ef6e" />
+  <link rel="shortcut icon" href="/img/icon.png?v=94632fe4" type="image/png" />
   <link rel="apple-touch-icon" href="/img/icon.png" />
   <script type="application/ld+json">
 {
@@ -111,7 +110,8 @@
 }
 </script>
   
-<link rel="stylesheet" href="style.css?v=i12yg">
+  <meta name="mx-cerez-simge" content="gizle" />
+<link rel="stylesheet" href="style.css?v=0932a0d6">
 </head>
 
 <body>
@@ -133,14 +133,20 @@
       }
     })();
   </script>
-  <div id="header"><div class="h0000-db" id="db-376md5" role="region" aria-label="Demo site uyarısı" data-tone="info" style="--db-bg:var(--mx-site-text, #1b1b1b);--db-fg:var(--mx-site-bg, #ffffff)">
-  <span class="material-symbols-outlined h0000-db-icon" aria-hidden="true">info</span>
-  <p class="h0000-db-text">Bu bir demo sitedir — içerik kurgusaldır, ödeme alınmaz</p>
-  <a class="h0000-db-cta" href="https://webyapar.com/temalar#lojistik" target="_blank" rel="noopener noreferrer">
-    <span>Bu temayı iste</span><span class="mx-visually-hidden"> (yeni sekmede açılır)</span>
-    <span class="material-symbols-outlined mx-flip h0000-db-arrow" aria-hidden="true">arrow_forward</span>
-  </a>
-  <a class="h0000-db-giris" href="https://webyapar.com/tr/login"><span class="material-symbols-outlined h0000-db-giris-ikon" aria-hidden="true">person</span><span class="h0000-db-giris-yazi">Üye Girişi</span></a>
+  <div id="header"><div class="h0000-db" id="db-376md5" data-tone="info" style="--db-bg:var(--mx-site-text, #1b1b1b);--db-fg:var(--mx-site-bg, #ffffff)" hidden>
+  <div class="h0000-db-kutu" role="dialog" aria-modal="true" aria-labelledby="db-376md5-b" aria-describedby="db-376md5-m" aria-label="Demo site uyarısı">
+    <span class="material-symbols-outlined h0000-db-icon" aria-hidden="true">info</span>
+    <p class="h0000-db-baslik" id="db-376md5-b">Demo site</p>
+    <p class="h0000-db-text" id="db-376md5-m">Bu bir demo sitedir — içerik kurgusaldır, ödeme alınmaz</p>
+    <div class="h0000-db-eylem">
+      <button type="button" class="h0000-db-ok" data-db-ok>Anladım</button>
+      <a class="h0000-db-cta" href="https://webyapar.com/temalar#lojistik" target="_blank" rel="noopener noreferrer">
+        <span>Bu temayı iste</span><span class="mx-visually-hidden"> (yeni sekmede açılır)</span>
+        <span class="material-symbols-outlined mx-flip h0000-db-arrow" aria-hidden="true">arrow_forward</span>
+      </a>
+      <a class="h0000-db-giris" href="https://webyapar.com/tr/login"><span class="material-symbols-outlined h0000-db-giris-ikon" aria-hidden="true">person</span><span class="h0000-db-giris-yazi">Üye Girişi</span></a>
+    </div>
+  </div>
 </div>
 <script defer src="https://webyapar.com/api/portal/tema-hata.js"></script>
 
@@ -151,65 +157,84 @@
     if (!kok) {
       return;
     }
-    var itilenler = [];
-    var gorulen = [];
+    var ANAHTAR = "mx-demo-onay";
+    var CEREZ = "mx_demo_onay";
 
-    function ustaTasi() {
-      var govde = document.body;
-      if (!govde || kok.parentNode === govde) {
+    function webyaparMi(host) {
+      host = String(host || "").toLowerCase();
+      return host === "webyapar.com" || host === "www.webyapar.com";
+    }
+    function hostAl(adres) {
+      try { return new URL(adres).hostname; } catch (e) { return ""; }
+    }
+    function webyaparIcinde() {
+      if (webyaparMi(location.hostname)) {
+        return true;
+      }
+      var cercevede = false;
+      try { cercevede = window.self !== window.top; } catch (e) { cercevede = true; }
+      if (!cercevede) {
+        return false;
+      }
+      var atalar = location.ancestorOrigins;
+      if (atalar && atalar.length) {
+        for (var i = 0; i < atalar.length; i++) {
+          if (webyaparMi(hostAl(atalar[i]))) { return true; }
+        }
+      }
+      return webyaparMi(hostAl(document.referrer));
+    }
+    function onayliMi() {
+      try { if (localStorage.getItem(ANAHTAR) === "1") { return true; } } catch (e) {}
+      return document.cookie.split(/;\s*/).indexOf(CEREZ + "=1") !== -1;
+    }
+    function onayla() {
+      try { localStorage.setItem(ANAHTAR, "1"); } catch (e) {}
+      var alan = /(^|\.)webyapar\.com$/i.test(location.hostname) ? "; domain=.webyapar.com" : "";
+      document.cookie = CEREZ + "=1; max-age=31536000; path=/; SameSite=Lax" + alan + (location.protocol === "https:" ? "; Secure" : "");
+    }
+
+    if (webyaparIcinde() || onayliMi()) {
+      kok.parentNode.removeChild(kok);
+      return;
+    }
+
+    var ok = kok.querySelector("[data-db-ok]");
+    var onceki = document.activeElement;
+    if (document.body && kok.parentNode !== document.body) {
+      document.body.appendChild(kok);
+    }
+    kok.hidden = false;
+    var eskiTasma = document.documentElement.style.overflow;
+    document.documentElement.style.overflow = "hidden";
+
+    function kapat() {
+      onayla();
+      document.documentElement.style.overflow = eskiTasma;
+      document.removeEventListener("keydown", tus, true);
+      if (kok.parentNode) { kok.parentNode.removeChild(kok); }
+      if (onceki && onceki.focus) { try { onceki.focus(); } catch (e) {} }
+    }
+    function tus(e) {
+      if (e.key === "Escape") {
+        e.preventDefault();
+        kapat();
         return;
       }
-      var ilk = document.getElementById("header");
-      if (ilk && ilk.parentNode === govde) {
-        govde.insertBefore(kok, ilk);
-      } else {
-        govde.insertBefore(kok, govde.firstChild);
+      if (e.key !== "Tab") {
+        return;
       }
+      var odak = kok.querySelectorAll("button, a[href]");
+      if (!odak.length) { return; }
+      var ilk = odak[0], son = odak[odak.length - 1];
+      if (e.shiftKey && document.activeElement === ilk) { e.preventDefault(); son.focus(); }
+      else if (!e.shiftKey && document.activeElement === son) { e.preventDefault(); ilk.focus(); }
     }
-
-    function adayMi(el) {
-      if (el === kok || kok.contains(el) || el.nodeType !== 1) {
-        return false;
-      }
-      var cs = window.getComputedStyle(el);
-      if ((cs.position !== "fixed" && cs.position !== "sticky") || cs.display === "none") {
-        return false;
-      }
-      
-      return parseFloat(cs.top) === 0 && el.offsetHeight > 0 && el.offsetHeight <= 200;
+    if (ok) {
+      ok.addEventListener("click", kapat);
+      setTimeout(function () { ok.focus(); }, 50);
     }
-
-    function it() {
-      var h = kok.offsetHeight;
-      document.documentElement.style.setProperty("--mx-demo-bandi-h", h + "px");
-      var liste = document.querySelectorAll("#header *, body > *");
-      for (var i = 0; i < liste.length; i++) {
-        var el = liste[i];
-        if (gorulen.indexOf(el) !== -1) {
-          continue;
-        }
-        if (adayMi(el)) {
-          gorulen.push(el);
-          itilenler.push(el);
-        }
-      }
-      for (var j = 0; j < itilenler.length; j++) {
-        itilenler[j].style.top = h + "px";
-      }
-    }
-
-    ustaTasi();
-    it();
-    window.addEventListener("load", function () {
-      ustaTasi();
-      it();
-      setTimeout(it, 400);
-      setTimeout(it, 1500);
-    });
-    window.addEventListener("resize", it);
-    if (window.ResizeObserver) {
-      new window.ResizeObserver(it).observe(kok);
-    }
+    document.addEventListener("keydown", tus, true);
   })();
 </script>
 <header class="h0001-ust-logo-blok h0001-ust-logo-blok--bassiz" >
@@ -408,52 +433,6 @@
 </section>
 
 
-<section class="b0001-sdv b0001-sdv--koyu b0001-sdv--bassiz b0001-sdv--n4" >
-  <div class="b0001-sdv-ic">
-    <header class="b0001-sdv-bas">
-      
-      
-      
-    </header>
-    <div class="b0001-sdv-sira"><div class="b0001-sdv-oge" style="--sdv-sira:0"><p class="b0001-sdv-sayi"><span class="b0001-sdv-onek"></span><span class="b0001-sdv-deger" data-hedef="3" data-ondalik="0">3</span><span class="b0001-sdv-sonek"></span></p><p class="b0001-sdv-etiket">Yetki belgesi türü</p></div><div class="b0001-sdv-oge" style="--sdv-sira:1"><p class="b0001-sdv-sayi"><span class="b0001-sdv-onek"></span><span class="b0001-sdv-deger" data-hedef="6" data-ondalik="0">6</span><span class="b0001-sdv-sonek"></span></p><p class="b0001-sdv-etiket">Hizmet alanı</p></div><div class="b0001-sdv-oge" style="--sdv-sira:2"><p class="b0001-sdv-sayi"><span class="b0001-sdv-onek"></span><span class="b0001-sdv-deger" data-hedef="4" data-ondalik="0">4</span><span class="b0001-sdv-sonek"></span></p><p class="b0001-sdv-etiket">Süreç adımı</p></div><div class="b0001-sdv-oge" style="--sdv-sira:3"><p class="b0001-sdv-sayi"><span class="b0001-sdv-onek"></span><span class="b0001-sdv-deger" data-hedef="6" data-ondalik="0">6</span><span class="b0001-sdv-sonek"></span></p><p class="b0001-sdv-etiket">Gün hizmet (haftalık)</p></div></div>
-  </div>
-</section>
-
-
-
-<script>
-  (() => {
-    const kok = document.querySelector(".b0001-sdv");
-    if (!kok || kok.dataset.sdvHazir) return;
-    kok.dataset.sdvHazir = "1";
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
-    const dil = document.documentElement.lang || undefined;
-    const degerler = [...kok.querySelectorAll(".b0001-sdv-deger")];
-    const bicim = (d, o) => { try { return new Intl.NumberFormat(dil, { minimumFractionDigits: o, maximumFractionDigits: o }).format(d); } catch (e) { return d.toFixed(o); } };
-    
-    degerler.forEach((el) => {
-      el.setAttribute("aria-label", el.textContent);
-      el.textContent = bicim(0, Number(el.dataset.ondalik) || 0);
-    });
-    const say = (el) => {
-      const hedef = Number(el.dataset.hedef) || 0;
-      const o = Number(el.dataset.ondalik) || 0;
-      const sure = 1600;
-      const bas = performance.now();
-      const adim = (t) => {
-        const p = Math.min(1, (t - bas) / sure);
-        const e = 1 - Math.pow(1 - p, 3);
-        if (p < 1) { el.textContent = bicim(hedef * e, o); requestAnimationFrame(adim); }
-        else el.textContent = el.getAttribute("aria-label"); 
-      };
-      requestAnimationFrame(adim);
-    };
-    const gozcu = new IntersectionObserver((g) => {
-      g.forEach((x) => { if (x.isIntersecting) { say(x.target); gozcu.unobserve(x.target); } });
-    }, { threshold: 0.4 });
-    degerler.forEach((el) => gozcu.observe(el));
-  })();
-</script>
 <section class="b0002-referans-cevir-kart" aria-labelledby="b0002-referans-cevir-kart-thnykb-b">
   <div class="b0002-referans-cevir-kart-ic">
     <header class="b0002-referans-cevir-kart-bas"><h2 class="b0002-referans-cevir-kart-baslik" id="b0002-referans-cevir-kart-thnykb-b">Birlikte çalıştığımız kurumlar (kurgusal)</h2></header>
@@ -538,15 +517,15 @@
   <p class="f0001-dk-text">Bu demo <bdi class="f0001-dk-brand" dir="ltr">Webyapar</bdi> tarafından hazırlanmıştır — <a class="f0001-dk-cta" href="https://webyapar.com/temalar#lojistik" target="_blank" rel="noopener noreferrer"><span>Bu temayı iste</span><span class="mx-visually-hidden"> (yeni sekmede açılır)</span><span class="material-symbols-outlined mx-flip f0001-dk-arrow" aria-hidden="true">arrow_forward</span></a></p>
 </div>
 
-<nav class="wm-yasal" aria-label="Kurumsal ve Yasal" style="box-sizing:border-box;width:100%;max-width:100%;padding:12px 16px;background:var(--mx-site-bg, #FFFCF7);color:var(--mx-site-text, #111111);display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;justify-content:center;text-align:center;overflow-wrap:anywhere"><strong style="color:var(--mx-site-text, #111111)">Kurumsal ve Yasal</strong><a href="/tr/misyon/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Misyon</a><a href="/tr/vizyon/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Vizyon</a><a href="/tr/kalitepolitikamiz/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Kalite Politikamız</a><a href="/tr/gizlilikpolitikasi/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Gizlilik Politikası</a><a href="/tr/kisiselveriler/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Kişisel Veriler</a><a href="/tr/kullanicahaklari/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Kullanıcı Hakları</a><a href="/tr/yasaluyari/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Yasal Uyarı</a></nav></div>
+<nav class="wm-yasal" aria-label="Kurumsal ve Yasal" style="box-sizing:border-box;width:100%;max-width:100%;padding:12px 16px;background:var(--mx-site-bg, #FFFCF7);color:var(--mx-site-text, #111111);display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;justify-content:center;text-align:center;overflow-wrap:anywhere"><strong style="color:var(--mx-site-text, #111111)">Kurumsal ve Yasal</strong><a href="/tr/misyon/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Misyon</a><a href="/tr/vizyon/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Vizyon</a><a href="/tr/kalitepolitikamiz/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Kalite Politikamız</a><a href="/tr/gizlilikpolitikasi/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Gizlilik Politikası</a><a href="/tr/kisiselveriler/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Kişisel Veriler</a><a href="/tr/kullanicahaklari/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Kullanıcı Hakları</a><a href="/tr/yasaluyari/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Yasal Uyarı</a><a href="#" role="button" class="wm-cerez-tercih" data-mx-cerez-tercih style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Çerez Tercihleri</a></nav></div>
 
   
 
   <script defer src="/src/swiper-bundle.min.js"></script>
-  <script defer src="/src/mx-ui.js?v=i12yg"></script>
-  <script defer src="/src/mx-store.js?v=i12yg"></script>
-  <script defer type="text/javascript" src="/src/js.js?v=i12yg"></script>
-  <script defer src="/src/cookie.js?v=i12yg"></script>
+  <script defer src="/src/mx-ui.js?v=7c1713d5"></script>
+  <script defer src="/src/mx-store.js?v=f12466fe"></script>
+  <script defer type="text/javascript" src="/src/js.js?v=b2eba89f"></script>
+  <script defer src="/src/cookie.js?v=2d1346e5"></script>
 
 </body>
 
